@@ -1295,6 +1295,7 @@ name = "type-safe-jev-tutorial"
 version = "0.1.0"
 source = { virtual = "." }
 dependencies = [
+    { name = "pydantic" },
     { name = "python-dotenv" },
     { name = "requests" },
     { name = "torch" },
@@ -1303,6 +1304,7 @@ dependencies = [
 
 [package.metadata]
 requires-dist = [
+    { name = "pydantic", specifier = ">=2.14.4" },
     { name = "python-dotenv", specifier = ">=1.2.4" },
     { name = "requests", specifier = ">=2.34.2" },
     { name = "torch", specifier = ">=2.15.0" },

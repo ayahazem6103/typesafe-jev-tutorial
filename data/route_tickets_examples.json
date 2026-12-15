@@ -1,0 +1,31 @@
+{
+    "task": "Route this support ticket.",
+    "queries": [
+        "I don't recognize a $49 charge on my credit card statement.",
+        "The app crashes every time I try to upload a document.",
+        "I forgot my password and can't sign in to my account.",
+        "I want to cancel my subscription, my account was hacked and my credit card info was stolen."
+    ],
+    "labels": [
+        {
+            "code": "A",
+            "name": "billing",
+            "definition": "money: charges, refunds, invoices, payments, cards"
+        },
+        {
+            "code": "B",
+            "name": "technical",
+            "definition": "the product is broken: crashes, errors, bugs, features not working"
+        },
+        {
+            "code": "C",
+            "name": "account",
+            "definition": "signing in: passwords, login, two-factor codes, locked accounts"
+        },
+        {
+            "code": "D",
+            "name": "escalate",
+            "definition": "anything else, or anything sensitive: legal, security, fraud, press, threats to cancel"
+        }
+    ]
+}
