@@ -44,6 +44,8 @@ uv sync
 cp .env.example .env        # optional: change MODEL_ID here
 uv run decide.py            # built-in example: one billing ticket
 uv run decide.py data/route_tickets_examples.json
+uv run traps.py             # the five traps, demonstrated on the same model
+uv run traps.py --trap 2    # just one
 ```
 
 After the first download, set `HF_HUB_OFFLINE=1` so runs stop checking the Hub.
@@ -132,6 +134,7 @@ See `data/route_tickets_examples.json` for a four-ticket example.
 | File | Purpose |
 |---|---|
 | `decide.py` | The whole idea: load request, build prompt, one forward pass, softmax over labels. |
+| `traps.py` | Five ways label scoring silently goes wrong, each printed live. Uses the same `MODEL_ID`. |
 | `data/route_tickets_examples.json` | Example routing request with four tickets. |
 | `.env.example` | `MODEL_ID` to use (any Hugging Face causal chat model). |
 
